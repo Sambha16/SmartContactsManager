@@ -12,6 +12,9 @@ import com.backend.Entity.Contacts;
 public interface ContactRepository extends JpaRepository<Contacts, String>{
 	
 	
+	public void findBYNumber();
+	
+		
 	
 
 }
